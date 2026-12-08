@@ -1,0 +1,151 @@
+{
+  "args": {
+    "source": "tiingo",
+    "signal": "holdings-exit",
+    "years": 10,
+    "horizons": [
+      5,
+      10,
+      20
+    ],
+    "stride": 5,
+    "minLookback": 250,
+    "capital": 5000,
+    "out": "holdings-exit-run.json",
+    "dryRun": false,
+    "sectorBreakdown": false,
+    "capBreakdown": false
+  },
+  "tickers": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "EEM",
+    "XLE",
+    "XLF",
+    "AAPL",
+    "MSFT",
+    "NVDA",
+    "AMZN",
+    "GOOGL",
+    "META",
+    "NFLX",
+    "CRM",
+    "TSLA",
+    "AMD",
+    "PLTR",
+    "COIN",
+    "UBER",
+    "PYPL",
+    "SNAP",
+    "JPM",
+    "BAC",
+    "GS",
+    "WFC",
+    "KO",
+    "MCD",
+    "WMT",
+    "HD",
+    "NKE",
+    "XOM",
+    "CVX",
+    "JNJ",
+    "UNH",
+    "PFE",
+    "MRNA",
+    "F",
+    "SOFI",
+    "T",
+    "INTC"
+  ],
+  "generatedAt": "2026-09-08T15:41:26.665Z",
+  "report": {
+    "sampleCount": 17490,
+    "byGrade": {
+      "5": {
+        "hold": {
+          "label": "hold",
+          "n": 8572,
+          "meanReturn": 0.00396663541229176,
+          "medianReturn": 0.004002637227706711,
+          "winRate": 0.5537797480167989,
+          "stdErr": 0.0005169211468210567
+        },
+        "watch": {
+          "label": "watch",
+          "n": 4541,
+          "meanReturn": 0.005064953733925962,
+          "medianReturn": 0.0047846889952821,
+          "winRate": 0.5608896718784409,
+          "stdErr": 0.0007649529167322429
+        },
+        "sell": {
+          "label": "sell",
+          "n": 4377,
+          "meanReturn": 0.003513386591056399,
+          "medianReturn": 0.004072167863608805,
+          "winRate": 0.538268220242175,
+          "stdErr": 0.000963666447523815
+        }
+      },
+      "10": {
+        "hold": {
+          "label": "hold",
+          "n": 8572,
+          "meanReturn": 0.007962103502379025,
+          "medianReturn": 0.006893745205354917,
+          "winRate": 0.5649790013999066,
+          "stdErr": 0.0007455706125202994
+        },
+        "watch": {
+          "label": "watch",
+          "n": 4541,
+          "meanReturn": 0.010001260013835658,
+          "medianReturn": 0.008461538465255956,
+          "winRate": 0.5756441312486237,
+          "stdErr": 0.0011461614507440492
+        },
+        "sell": {
+          "label": "sell",
+          "n": 4377,
+          "meanReturn": 0.007533511500128077,
+          "medianReturn": 0.008403904583360343,
+          "winRate": 0.5538039753255655,
+          "stdErr": 0.0013427356817985318
+        }
+      },
+      "20": {
+        "hold": {
+          "label": "hold",
+          "n": 8572,
+          "meanReturn": 0.015687711162425233,
+          "medianReturn": 0.014598174920383428,
+          "winRate": 0.5862109192720485,
+          "stdErr": 0.0010996260381016198
+        },
+        "watch": {
+          "label": "watch",
+          "n": 4541,
+          "meanReturn": 0.018877969794136296,
+          "medianReturn": 0.01346225018484418,
+          "winRate": 0.5829112530279674,
+          "stdErr": 0.0016787936177163256
+        },
+        "sell": {
+          "label": "sell",
+          "n": 4377,
+          "meanReturn": 0.017546333950790808,
+          "medianReturn": 0.014434584085282847,
+          "winRate": 0.5636280557459447,
+          "stdErr": 0.0019005089573013974
+        }
+      }
+    },
+    "byDecile": {
+      "5": {},
+      "10": {},
+      "20": {}
+    }
+  }
+}

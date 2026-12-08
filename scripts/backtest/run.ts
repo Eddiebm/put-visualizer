@@ -70,7 +70,9 @@
 //   npm run backtest:alex -- --signal=holdings-entry --source=tiingo --years=10
 //   npm run backtest:alex -- --signal=holdings-exit --tickers=AAPL,MSFT,NVDA --out=my-run.json
 
-import { writeFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
 import type { Bar } from "../../src/types";
 import { COMPANIES } from "../../src/appConstants";
 import {
@@ -226,10 +228,28 @@ async function fetchBarsFor(sym: string, tickers: string[], args: Args): Promise
     return fetchDailyBarsAlpaca(sym, args.years, alpacaCredsFromEnv()!);
   }
   if (args.source === "tiingo") {
+    const cached = loadCachedTiingoBars(sym, args.years);
+    if (cached) return cached;
     return fetchDailyBarsTiingo(sym, args.years, tiingoKeyFromEnv()!);
   }
   // norgate
   return loadNorgateBarsForSymbol(args.norgateDir!, sym, args.norgateColumns ?? DEFAULT_NORGATE_COLUMNS);
+}
+
+function loadCachedTiingoBars(sym: string, years: number): Bar[] | null {
+  const path = join(dirname(fileURLToPath(import.meta.url)), "cache", "tiingo", `${sym.toUpperCase()}.json`);
+  if (!existsSync(path)) return null;
+  try {
+    const parsed = JSON.parse(readFileSync(path, "utf8")) as { years?: number; bars?: Bar[] };
+    if (!Array.isArray(parsed.bars) || parsed.bars.length === 0) return null;
+    if ((parsed.years ?? 0) < years) return null;
+    const cutoff = new Date();
+    cutoff.setFullYear(cutoff.getFullYear() - years);
+    const iso = cutoff.toISOString().slice(0, 10);
+    return parsed.bars.filter((b) => (b.t ?? "").slice(0, 10) >= iso);
+  } catch {
+    return null;
+  }
 }
 
 function checkCredentials(args: Args): void {

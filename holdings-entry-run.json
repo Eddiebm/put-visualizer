@@ -1,0 +1,151 @@
+{
+  "args": {
+    "source": "tiingo",
+    "signal": "holdings-entry",
+    "years": 10,
+    "horizons": [
+      5,
+      10,
+      20
+    ],
+    "stride": 5,
+    "minLookback": 250,
+    "capital": 5000,
+    "out": "holdings-entry-run.json",
+    "dryRun": false,
+    "sectorBreakdown": false,
+    "capBreakdown": false
+  },
+  "tickers": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "GLD",
+    "EEM",
+    "XLE",
+    "XLF",
+    "AAPL",
+    "MSFT",
+    "NVDA",
+    "AMZN",
+    "GOOGL",
+    "META",
+    "NFLX",
+    "CRM",
+    "TSLA",
+    "AMD",
+    "PLTR",
+    "COIN",
+    "UBER",
+    "PYPL",
+    "SNAP",
+    "JPM",
+    "BAC",
+    "GS",
+    "WFC",
+    "KO",
+    "MCD",
+    "WMT",
+    "HD",
+    "NKE",
+    "XOM",
+    "CVX",
+    "JNJ",
+    "UNH",
+    "PFE",
+    "MRNA",
+    "F",
+    "SOFI",
+    "T",
+    "INTC"
+  ],
+  "generatedAt": "2026-09-08T15:41:22.170Z",
+  "report": {
+    "sampleCount": 17490,
+    "byGrade": {
+      "5": {
+        "buy": {
+          "label": "buy",
+          "n": 4436,
+          "meanReturn": 0.003706409990698761,
+          "medianReturn": 0.00455620636341726,
+          "winRate": 0.5653742110009017,
+          "stdErr": 0.0005946120364355656
+        },
+        "wait": {
+          "label": "wait",
+          "n": 5975,
+          "meanReturn": 0.004602609189947299,
+          "medianReturn": 0.0036689169368224746,
+          "winRate": 0.5472803347280335,
+          "stdErr": 0.0007001071492771803
+        },
+        "avoid": {
+          "label": "avoid",
+          "n": 7079,
+          "meanReturn": 0.004017208947634113,
+          "medianReturn": 0.004503965875657633,
+          "winRate": 0.5469699110043792,
+          "stdErr": 0.000706854426200032
+        }
+      },
+      "10": {
+        "buy": {
+          "label": "buy",
+          "n": 4436,
+          "meanReturn": 0.007173068964533832,
+          "medianReturn": 0.00721624966577005,
+          "winRate": 0.5759693417493237,
+          "stdErr": 0.0008860710333910833
+        },
+        "wait": {
+          "label": "wait",
+          "n": 5975,
+          "meanReturn": 0.009333760765686863,
+          "medianReturn": 0.007130124775964095,
+          "winRate": 0.5606694560669456,
+          "stdErr": 0.000995087083549203
+        },
+        "avoid": {
+          "label": "avoid",
+          "n": 7079,
+          "meanReturn": 0.008341870077642385,
+          "medianReturn": 0.008547008547008619,
+          "winRate": 0.5616612515892075,
+          "stdErr": 0.001015499016610535
+        }
+      },
+      "20": {
+        "buy": {
+          "label": "buy",
+          "n": 4436,
+          "meanReturn": 0.014069962996070816,
+          "medianReturn": 0.014166945373354474,
+          "winRate": 0.5894950405770965,
+          "stdErr": 0.0013258213086705017
+        },
+        "wait": {
+          "label": "wait",
+          "n": 5975,
+          "meanReturn": 0.016690764827875904,
+          "medianReturn": 0.01408201222233861,
+          "winRate": 0.5815899581589958,
+          "stdErr": 0.0014343967643146553
+        },
+        "avoid": {
+          "label": "avoid",
+          "n": 7079,
+          "meanReturn": 0.019050508394542393,
+          "medianReturn": 0.014434584085282847,
+          "winRate": 0.5719734425766351,
+          "stdErr": 0.001468587618468162
+        }
+      }
+    },
+    "byDecile": {
+      "5": {},
+      "10": {},
+      "20": {}
+    }
+  }
+}
